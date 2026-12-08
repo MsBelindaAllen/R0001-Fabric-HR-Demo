@@ -1,0 +1,359 @@
+[
+  {
+    "EmployeeID": "E001",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2017-04-27",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E002",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2026-04-10",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E003",
+    "DepartmentID": 3,
+    "JobTitle": "Specialist",
+    "HireDate": "2020-02-17",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E004",
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
+    "HireDate": "2022-04-29",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E005",
+    "DepartmentID": 5,
+    "JobTitle": "Associate",
+    "HireDate": "2021-09-03",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E006",
+    "DepartmentID": 6,
+    "JobTitle": "Director",
+    "HireDate": "2017-06-09",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E007",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2019-10-17",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E008",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2024-02-17",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E009",
+    "DepartmentID": 3,
+    "JobTitle": "Specialist",
+    "HireDate": "2023-04-20",
+    "EmploymentStatus": "Inactive"
+  },
+  {
+    "EmployeeID": "E010",
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
+    "HireDate": "2023-09-13",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E011",
+    "DepartmentID": 5,
+    "JobTitle": "Associate",
+    "HireDate": "2026-01-21",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E012",
+    "DepartmentID": 6,
+    "JobTitle": "Director",
+    "HireDate": "2017-04-19",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E013",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2025-03-27",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E014",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2017-03-14",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E015",
+    "DepartmentID": 3,
+    "JobTitle": "Specialist",
+    "HireDate": "2018-10-14",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E016",
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
+    "HireDate": "2024-01-12",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E017",
+    "DepartmentID": 999,
+    "JobTitle": "Associate",
+    "HireDate": "2021-12-20",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E018",
+    "DepartmentID": 6,
+    "JobTitle": "Director",
+    "HireDate": "2019-03-06",
+    "EmploymentStatus": "Inactive"
+  },
+  {
+    "EmployeeID": "E019",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2017-03-15",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E020",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2024-12-23",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E021",
+    "DepartmentID": 3,
+    "JobTitle": "Specialist",
+    "HireDate": "2024-04-16",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E022",
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
+    "HireDate": "2019-12-06",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E023",
+    "DepartmentID": 5,
+    "JobTitle": "Associate",
+    "HireDate": "not-a-date",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E024",
+    "DepartmentID": 6,
+    "JobTitle": "Director",
+    "HireDate": "2024-09-01",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E025",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2017-02-18",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E026",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2020-11-03",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E027",
+    "DepartmentID": 3,
+    "JobTitle": "Specialist",
+    "HireDate": "2019-05-25",
+    "EmploymentStatus": "Inactive"
+  },
+  {
+    "EmployeeID": "E028",
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
+    "HireDate": "2018-09-30",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E029",
+    "DepartmentID": 5,
+    "JobTitle": "Associate",
+    "HireDate": "2019-05-23",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E030",
+    "DepartmentID": 6,
+    "JobTitle": "Director",
+    "HireDate": "2025-11-03",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E031",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2020-04-02",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E032",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2020-10-13",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E033",
+    "DepartmentID": 3,
+    "JobTitle": "Specialist",
+    "HireDate": "2023-02-04",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E034",
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
+    "HireDate": "2018-03-15",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E035",
+    "DepartmentID": 5,
+    "JobTitle": "Associate",
+    "HireDate": "2020-02-15",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E036",
+    "DepartmentID": 6,
+    "JobTitle": "Director",
+    "HireDate": "2018-12-13",
+    "EmploymentStatus": "Inactive"
+  },
+  {
+    "EmployeeID": "E037",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2019-04-07",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E038",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2026-04-22",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E039",
+    "DepartmentID": 3,
+    "JobTitle": "Specialist",
+    "HireDate": "2021-03-16",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E040",
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
+    "HireDate": "2023-03-02",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E041",
+    "DepartmentID": 5,
+    "JobTitle": "Associate",
+    "HireDate": "2026-05-11",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E042",
+    "DepartmentID": 6,
+    "JobTitle": "Director",
+    "HireDate": "2025-02-28",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E043",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2021-01-26",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E044",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2022-05-07",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E045",
+    "DepartmentID": 3,
+    "JobTitle": "Specialist",
+    "HireDate": "2021-01-25",
+    "EmploymentStatus": "Inactive"
+  },
+  {
+    "EmployeeID": "E046",
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
+    "HireDate": "2018-11-22",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E047",
+    "DepartmentID": 5,
+    "JobTitle": "Associate",
+    "HireDate": "2025-01-22",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E048",
+    "DepartmentID": 6,
+    "JobTitle": "Director",
+    "HireDate": "2020-11-11",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E049",
+    "DepartmentID": 1,
+    "JobTitle": "Analyst",
+    "HireDate": "2024-04-06",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E050",
+    "DepartmentID": 2,
+    "JobTitle": "Coordinator",
+    "HireDate": "2018-12-23",
+    "EmploymentStatus": "Active"
+  },
+  {
+    "EmployeeID": "E005",
+    "DepartmentID": 5,
+    "JobTitle": "Associate",
+    "HireDate": "2021-09-03",
+    "EmploymentStatus": "Active"
+  }
+]

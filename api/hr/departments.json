@@ -1,0 +1,32 @@
+[
+  {
+    "DepartmentID": 1,
+    "DepartmentName": "Human Resources",
+    "ManagerEmployeeID": "E001"
+  },
+  {
+    "DepartmentID": 2,
+    "DepartmentName": "Finance",
+    "ManagerEmployeeID": "E009"
+  },
+  {
+    "DepartmentID": 3,
+    "DepartmentName": "Operations",
+    "ManagerEmployeeID": "E017"
+  },
+  {
+    "DepartmentID": 4,
+    "DepartmentName": "Information Technology",
+    "ManagerEmployeeID": "E025"
+  },
+  {
+    "DepartmentID": 5,
+    "DepartmentName": "Clinical Services",
+    "ManagerEmployeeID": "E033"
+  },
+  {
+    "DepartmentID": 6,
+    "DepartmentName": "Administration",
+    "ManagerEmployeeID": "E041"
+  }
+]

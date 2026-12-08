@@ -1,0 +1,18 @@
+{
+  "dataset": "Synthetic HR Domain",
+  "version": "0.1",
+  "published_date": "2026-12-08",
+  "classification": "PUBLIC SYNTHETIC DEMO DATA",
+  "files": [
+    "employees.json",
+    "departments.json",
+    "compensation.json",
+    "training.json"
+  ],
+  "expected_source_rows": {
+    "employees": 51,
+    "departments": 6,
+    "compensation": 49,
+    "training": 50
+  }
+}
