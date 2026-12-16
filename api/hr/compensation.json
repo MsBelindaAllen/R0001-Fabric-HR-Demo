@@ -1,295 +1,295 @@
 [
   {
     "EmployeeID": "E001",
-    "AnnualSalary": 60812,
+    "AnnualSalary": 60812.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E002",
-    "AnnualSalary": 115503,
+    "AnnualSalary": 115503.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E003",
-    "AnnualSalary": 134544,
+    "AnnualSalary": 134544.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E004",
-    "AnnualSalary": 119090,
+    "AnnualSalary": 119090.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E005",
-    "AnnualSalary": 154332,
+    "AnnualSalary": 154332.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E006",
-    "AnnualSalary": 99804,
+    "AnnualSalary": 99804.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E007",
-    "AnnualSalary": 154320,
+    "AnnualSalary": 154320.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E008",
-    "AnnualSalary": 115745,
+    "AnnualSalary": 115745.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E009",
-    "AnnualSalary": 96899,
+    "AnnualSalary": 96899.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E010",
-    "AnnualSalary": 85201,
+    "AnnualSalary": 85201.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E011",
-    "AnnualSalary": 53242,
+    "AnnualSalary": 53242.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E013",
-    "AnnualSalary": 123855,
+    "AnnualSalary": 123855.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E014",
-    "AnnualSalary": 88983,
+    "AnnualSalary": 88983.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E015",
-    "AnnualSalary": 69072,
+    "AnnualSalary": 69072.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E016",
-    "AnnualSalary": 150239,
+    "AnnualSalary": 150239.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E017",
-    "AnnualSalary": 96961,
+    "AnnualSalary": 96961.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E018",
-    "AnnualSalary": 138046,
+    "AnnualSalary": 138046.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E019",
-    "AnnualSalary": 103992,
+    "AnnualSalary": 103992.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E020",
-    "AnnualSalary": 68276,
+    "AnnualSalary": 68276.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E021",
-    "AnnualSalary": 154440,
+    "AnnualSalary": 154440.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E022",
-    "AnnualSalary": 123180,
+    "AnnualSalary": 123180.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E023",
-    "AnnualSalary": 130157,
+    "AnnualSalary": 130157.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E024",
-    "AnnualSalary": 70920,
+    "AnnualSalary": 70920.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E025",
-    "AnnualSalary": 74462,
+    "AnnualSalary": 74462.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E026",
-    "AnnualSalary": 101626,
+    "AnnualSalary": 101626.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E027",
-    "AnnualSalary": 120133,
+    "AnnualSalary": 120133.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E028",
-    "AnnualSalary": 87189,
+    "AnnualSalary": 87189.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E029",
-    "AnnualSalary": 140347,
+    "AnnualSalary": 140347.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E030",
-    "AnnualSalary": -1500,
+    "AnnualSalary": -1500.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E031",
-    "AnnualSalary": 56933,
+    "AnnualSalary": 56933.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E032",
-    "AnnualSalary": 52493,
+    "AnnualSalary": 52493.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E033",
-    "AnnualSalary": 107199,
+    "AnnualSalary": 107199.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E034",
-    "AnnualSalary": 148443,
+    "AnnualSalary": 148443.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E035",
-    "AnnualSalary": 135802,
+    "AnnualSalary": 135802.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E036",
-    "AnnualSalary": 136005,
+    "AnnualSalary": 136005.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E037",
-    "AnnualSalary": 83484,
+    "AnnualSalary": 83484.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E038",
-    "AnnualSalary": 60111,
+    "AnnualSalary": 60111.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E039",
-    "AnnualSalary": 65148,
+    "AnnualSalary": 65148.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E040",
-    "AnnualSalary": 150761,
+    "AnnualSalary": 150761.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E041",
-    "AnnualSalary": 138595,
+    "AnnualSalary": 138595.0,
     "BonusTargetPct": 0,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E042",
-    "AnnualSalary": 140216,
+    "AnnualSalary": 140216.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E043",
-    "AnnualSalary": 103153,
+    "AnnualSalary": 103153.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E044",
-    "AnnualSalary": 99521,
+    "AnnualSalary": 99521.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E045",
-    "AnnualSalary": 134055,
+    "AnnualSalary": 134055.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E046",
-    "AnnualSalary": 73701,
+    "AnnualSalary": 73701.0,
     "BonusTargetPct": 0.15,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E047",
-    "AnnualSalary": 70996,
+    "AnnualSalary": 70996.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E048",
-    "AnnualSalary": 77545,
+    "AnnualSalary": 77545.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E049",
-    "AnnualSalary": 61963,
+    "AnnualSalary": 61963.0,
     "BonusTargetPct": 0.05,
     "EffectiveDate": "2026-01-01"
   },
   {
     "EmployeeID": "E050",
-    "AnnualSalary": 130300,
+    "AnnualSalary": 130300.0,
     "BonusTargetPct": 0.1,
     "EffectiveDate": "2026-01-01"
   }
