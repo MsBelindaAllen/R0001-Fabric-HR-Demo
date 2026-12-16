@@ -1,48 +1,62 @@
 [
   {
     "EmployeeID": "E001",
+    "EmployeeName": "Quinn Wells",
+    "ManagerID": null,
     "DepartmentID": 1,
-    "JobTitle": "Analyst",
+    "JobTitle": "Manager",
     "HireDate": "2017-04-27",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E002",
-    "DepartmentID": 2,
+    "EmployeeName": "Jamie Hayes",
+    "ManagerID": "E001",
+    "DepartmentID": 1,
     "JobTitle": "Coordinator",
     "HireDate": "2026-04-10",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E003",
-    "DepartmentID": 3,
+    "EmployeeName": "Jordan Foster",
+    "ManagerID": "E001",
+    "DepartmentID": 1,
     "JobTitle": "Specialist",
     "HireDate": "2020-02-17",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E004",
-    "DepartmentID": 4,
+    "EmployeeName": "Parker Lane",
+    "ManagerID": "E001",
+    "DepartmentID": 1,
     "JobTitle": "Manager",
     "HireDate": "2022-04-29",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E005",
-    "DepartmentID": 5,
+    "EmployeeName": "Sage Adams",
+    "ManagerID": "E001",
+    "DepartmentID": 1,
     "JobTitle": "Associate",
     "HireDate": "2021-09-03",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E006",
-    "DepartmentID": 6,
+    "EmployeeName": "Morgan Morgan",
+    "ManagerID": "E001",
+    "DepartmentID": 1,
     "JobTitle": "Director",
     "HireDate": "2017-06-09",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E007",
+    "EmployeeName": "Reese Ellis",
+    "ManagerID": "E001",
     "DepartmentID": 1,
     "JobTitle": "Analyst",
     "HireDate": "2019-10-17",
@@ -50,48 +64,62 @@
   },
   {
     "EmployeeID": "E008",
-    "DepartmentID": 2,
+    "EmployeeName": "Emerson Bailey",
+    "ManagerID": "E001",
+    "DepartmentID": 1,
     "JobTitle": "Coordinator",
     "HireDate": "2024-02-17",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E009",
-    "DepartmentID": 3,
-    "JobTitle": "Specialist",
+    "EmployeeName": "Riley Cole",
+    "ManagerID": null,
+    "DepartmentID": 2,
+    "JobTitle": "Manager",
     "HireDate": "2023-04-20",
     "EmploymentStatus": "Inactive"
   },
   {
     "EmployeeID": "E010",
-    "DepartmentID": 4,
+    "EmployeeName": "Skyler Reed",
+    "ManagerID": "E009",
+    "DepartmentID": 2,
     "JobTitle": "Manager",
     "HireDate": "2023-09-13",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E011",
-    "DepartmentID": 5,
+    "EmployeeName": "Hayden Brooks",
+    "ManagerID": "E009",
+    "DepartmentID": 2,
     "JobTitle": "Associate",
     "HireDate": "2026-01-21",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E012",
-    "DepartmentID": 6,
+    "EmployeeName": "Casey Price",
+    "ManagerID": "E009",
+    "DepartmentID": 2,
     "JobTitle": "Director",
     "HireDate": "2017-04-19",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E013",
-    "DepartmentID": 1,
+    "EmployeeName": "Drew Perry",
+    "ManagerID": "E009",
+    "DepartmentID": 2,
     "JobTitle": "Analyst",
     "HireDate": "2025-03-27",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E014",
+    "EmployeeName": "Blair Bennett",
+    "ManagerID": "E009",
     "DepartmentID": 2,
     "JobTitle": "Coordinator",
     "HireDate": "2017-03-14",
@@ -99,48 +127,62 @@
   },
   {
     "EmployeeID": "E015",
-    "DepartmentID": 3,
+    "EmployeeName": "Taylor Mason",
+    "ManagerID": "E009",
+    "DepartmentID": 2,
     "JobTitle": "Specialist",
     "HireDate": "2018-10-14",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E016",
-    "DepartmentID": 4,
+    "EmployeeName": "Rowan Wells",
+    "ManagerID": "E009",
+    "DepartmentID": 2,
     "JobTitle": "Manager",
     "HireDate": "2024-01-12",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E017",
+    "EmployeeName": "Kendall Hayes",
+    "ManagerID": null,
     "DepartmentID": 999,
-    "JobTitle": "Associate",
+    "JobTitle": "Manager",
     "HireDate": "2021-12-20",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E018",
-    "DepartmentID": 6,
+    "EmployeeName": "Cameron Foster",
+    "ManagerID": "E017",
+    "DepartmentID": 3,
     "JobTitle": "Director",
     "HireDate": "2019-03-06",
     "EmploymentStatus": "Inactive"
   },
   {
     "EmployeeID": "E019",
-    "DepartmentID": 1,
+    "EmployeeName": "Alex Lane",
+    "ManagerID": "E017",
+    "DepartmentID": 3,
     "JobTitle": "Analyst",
     "HireDate": "2017-03-15",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E020",
-    "DepartmentID": 2,
+    "EmployeeName": "Avery Adams",
+    "ManagerID": "E017",
+    "DepartmentID": 3,
     "JobTitle": "Coordinator",
     "HireDate": "2024-12-23",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E021",
+    "EmployeeName": "Quinn Morgan",
+    "ManagerID": "E017",
     "DepartmentID": 3,
     "JobTitle": "Specialist",
     "HireDate": "2024-04-16",
@@ -148,48 +190,62 @@
   },
   {
     "EmployeeID": "E022",
-    "DepartmentID": 4,
+    "EmployeeName": "Jamie Ellis",
+    "ManagerID": "E017",
+    "DepartmentID": 3,
     "JobTitle": "Manager",
     "HireDate": "2019-12-06",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E023",
-    "DepartmentID": 5,
+    "EmployeeName": "Jordan Bailey",
+    "ManagerID": "E017",
+    "DepartmentID": 3,
     "JobTitle": "Associate",
     "HireDate": "not-a-date",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E024",
-    "DepartmentID": 6,
+    "EmployeeName": "Parker Cole",
+    "ManagerID": "E017",
+    "DepartmentID": 3,
     "JobTitle": "Director",
     "HireDate": "2024-09-01",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E025",
-    "DepartmentID": 1,
-    "JobTitle": "Analyst",
+    "EmployeeName": "Sage Reed",
+    "ManagerID": null,
+    "DepartmentID": 4,
+    "JobTitle": "Manager",
     "HireDate": "2017-02-18",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E026",
-    "DepartmentID": 2,
+    "EmployeeName": "Morgan Brooks",
+    "ManagerID": "E025",
+    "DepartmentID": 4,
     "JobTitle": "Coordinator",
     "HireDate": "2020-11-03",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E027",
-    "DepartmentID": 3,
+    "EmployeeName": "Reese Price",
+    "ManagerID": "E025",
+    "DepartmentID": 4,
     "JobTitle": "Specialist",
     "HireDate": "2019-05-25",
     "EmploymentStatus": "Inactive"
   },
   {
     "EmployeeID": "E028",
+    "EmployeeName": "Emerson Perry",
+    "ManagerID": "E025",
     "DepartmentID": 4,
     "JobTitle": "Manager",
     "HireDate": "2018-09-30",
@@ -197,48 +253,62 @@
   },
   {
     "EmployeeID": "E029",
-    "DepartmentID": 5,
+    "EmployeeName": "Riley Bennett",
+    "ManagerID": "E025",
+    "DepartmentID": 4,
     "JobTitle": "Associate",
     "HireDate": "2019-05-23",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E030",
-    "DepartmentID": 6,
+    "EmployeeName": "Skyler Mason",
+    "ManagerID": "E025",
+    "DepartmentID": 4,
     "JobTitle": "Director",
     "HireDate": "2025-11-03",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E031",
-    "DepartmentID": 1,
+    "EmployeeName": "Hayden Wells",
+    "ManagerID": "E025",
+    "DepartmentID": 4,
     "JobTitle": "Analyst",
     "HireDate": "2020-04-02",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E032",
-    "DepartmentID": 2,
+    "EmployeeName": "Casey Hayes",
+    "ManagerID": "E025",
+    "DepartmentID": 4,
     "JobTitle": "Coordinator",
     "HireDate": "2020-10-13",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E033",
-    "DepartmentID": 3,
-    "JobTitle": "Specialist",
+    "EmployeeName": "Drew Foster",
+    "ManagerID": null,
+    "DepartmentID": 5,
+    "JobTitle": "Manager",
     "HireDate": "2023-02-04",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E034",
-    "DepartmentID": 4,
+    "EmployeeName": "Blair Lane",
+    "ManagerID": "E033",
+    "DepartmentID": 5,
     "JobTitle": "Manager",
     "HireDate": "2018-03-15",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E035",
+    "EmployeeName": "Taylor Adams",
+    "ManagerID": "E033",
     "DepartmentID": 5,
     "JobTitle": "Associate",
     "HireDate": "2020-02-15",
@@ -246,48 +316,62 @@
   },
   {
     "EmployeeID": "E036",
-    "DepartmentID": 6,
+    "EmployeeName": "Rowan Morgan",
+    "ManagerID": "E033",
+    "DepartmentID": 5,
     "JobTitle": "Director",
     "HireDate": "2018-12-13",
     "EmploymentStatus": "Inactive"
   },
   {
     "EmployeeID": "E037",
-    "DepartmentID": 1,
+    "EmployeeName": "Kendall Ellis",
+    "ManagerID": "E033",
+    "DepartmentID": 5,
     "JobTitle": "Analyst",
     "HireDate": "2019-04-07",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E038",
-    "DepartmentID": 2,
+    "EmployeeName": "Cameron Bailey",
+    "ManagerID": "E033",
+    "DepartmentID": 5,
     "JobTitle": "Coordinator",
     "HireDate": "2026-04-22",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E039",
-    "DepartmentID": 3,
+    "EmployeeName": "Alex Cole",
+    "ManagerID": "E033",
+    "DepartmentID": 5,
     "JobTitle": "Specialist",
     "HireDate": "2021-03-16",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E040",
-    "DepartmentID": 4,
+    "EmployeeName": "Avery Reed",
+    "ManagerID": "E033",
+    "DepartmentID": 5,
     "JobTitle": "Manager",
     "HireDate": "2023-03-02",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E041",
-    "DepartmentID": 5,
-    "JobTitle": "Associate",
+    "EmployeeName": "Quinn Brooks",
+    "ManagerID": null,
+    "DepartmentID": 6,
+    "JobTitle": "Manager",
     "HireDate": "2026-05-11",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E042",
+    "EmployeeName": "Jamie Price",
+    "ManagerID": "E041",
     "DepartmentID": 6,
     "JobTitle": "Director",
     "HireDate": "2025-02-28",
@@ -295,41 +379,53 @@
   },
   {
     "EmployeeID": "E043",
-    "DepartmentID": 1,
+    "EmployeeName": "Jordan Perry",
+    "ManagerID": "E041",
+    "DepartmentID": 6,
     "JobTitle": "Analyst",
     "HireDate": "2021-01-26",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E044",
-    "DepartmentID": 2,
+    "EmployeeName": "Parker Bennett",
+    "ManagerID": "E041",
+    "DepartmentID": 6,
     "JobTitle": "Coordinator",
     "HireDate": "2022-05-07",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E045",
-    "DepartmentID": 3,
+    "EmployeeName": "Sage Mason",
+    "ManagerID": "E041",
+    "DepartmentID": 6,
     "JobTitle": "Specialist",
     "HireDate": "2021-01-25",
     "EmploymentStatus": "Inactive"
   },
   {
     "EmployeeID": "E046",
-    "DepartmentID": 4,
+    "EmployeeName": "Morgan Wells",
+    "ManagerID": "E041",
+    "DepartmentID": 6,
     "JobTitle": "Manager",
     "HireDate": "2018-11-22",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E047",
-    "DepartmentID": 5,
+    "EmployeeName": "Reese Hayes",
+    "ManagerID": "E041",
+    "DepartmentID": 6,
     "JobTitle": "Associate",
     "HireDate": "2025-01-22",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E048",
+    "EmployeeName": "Emerson Foster",
+    "ManagerID": "E041",
     "DepartmentID": 6,
     "JobTitle": "Director",
     "HireDate": "2020-11-11",
@@ -337,21 +433,27 @@
   },
   {
     "EmployeeID": "E049",
-    "DepartmentID": 1,
+    "EmployeeName": "Riley Lane",
+    "ManagerID": "E041",
+    "DepartmentID": 6,
     "JobTitle": "Analyst",
     "HireDate": "2024-04-06",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E050",
-    "DepartmentID": 2,
+    "EmployeeName": "Skyler Adams",
+    "ManagerID": "E041",
+    "DepartmentID": 6,
     "JobTitle": "Coordinator",
     "HireDate": "2018-12-23",
     "EmploymentStatus": "Active"
   },
   {
     "EmployeeID": "E005",
-    "DepartmentID": 5,
+    "EmployeeName": "Sage Adams",
+    "ManagerID": "E001",
+    "DepartmentID": 1,
     "JobTitle": "Associate",
     "HireDate": "2021-09-03",
     "EmploymentStatus": "Active"
